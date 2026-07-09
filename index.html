@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Web Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">DevStudio</div>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#contact" class="btn-primary btn-nav">Get a Free Mockup</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h1>Transform Your Google Maps Presence into a <span>Conversion Engine</span></h1>
+      <p>A modern, mobile-friendly website tailored to your business builds trust, gets more leads, and showcases your
+        services professionally.</p>
+      <a href="#contact" class="btn-primary btn-large">Request Your Free Homepage Mockup</a>
+    </div>
+    <div class="hero-visual">
+      <div class="code-editor">
+        <div class="editor-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="editor-body">
+          <pre><code id="typewriter"></code></pre>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Recent Projects</h2>
+        <p>Clean, modern, and effective websites built for growth.</p>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-image project-1"></div>
+          <div class="project-info">
+            <h3>Interactive Resume Builder</h3>
+            <p>A fast, responsive React application allowing users to build and export professional resumes using docx
+              and file-saver.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--accent-color);"><strong>Tech Stack:</strong>
+              React, Vite</p>
+            <a href="https://davindersmagh.github.io/Resume-Builder/" class="project-link" target="_blank"
+              title="Replace # with your live URL">View Project
+              &rarr;</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-image project-2"></div>
+          <div class="project-info">
+            <h3>Luxe Couture Boutique</h3>
+            <p>A full-stack e-commerce platform built for a premium shopping experience, complete with frontend and
+              backend services.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--accent-color);"><strong>Tech Stack:</strong>
+              Full-Stack E-Commerce</p>
+            <a href="https://davindersmagh.github.io/luxe-couture-boutique/" class="project-link" target="_blank"
+              title="Replace # with your live URL">View Project &rarr;</a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-image project-3"></div>
+          <div class="project-info">
+            <h3>Smagh-Deep (Animated MERN)</h3>
+            <p>A highly interactive full-stack application featuring advanced animations with GSAP and Framer Motion,
+              audio integration, and a Node/Mongoose backend.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--accent-color);"><strong>Tech Stack:</strong>
+              MERN, GSAP, Framer Motion</p>
+            <a href="https://davindersmagh.github.io/SMAGHDEEP/" class="project-link" target="_blank">View Project
+              &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why You Need a Dedicated Website</h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="icon">🏆</div>
+          <h3>Build Trust</h3>
+          <p>Customers trust businesses with a professional online presence.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon">📈</div>
+          <h3>Get More Leads</h3>
+          <p>Turn visitors from Google Maps into actual paying customers.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon">🌟</div>
+          <h3>Showcase Services</h3>
+          <p>Display your products, services, and past work beautifully.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="icon">📍</div>
+          <h3>Always Open</h3>
+          <p>Your website acts as a 24/7 salesperson for your business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-container">
+      <div class="contact-text">
+        <h2>Ready to upgrade your online presence?</h2>
+        <p>Let's talk! I'll create a <strong>FREE homepage mockup</strong> with no obligation. If you like it, we can
+          discuss taking it further.</p>
+      </div>
+      <div class="contact-form-wrapper">
+        <form id="contactForm" class="glass-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="businessName">Business Name</label>
+            <input type="text" id="businessName" name="businessName" required placeholder="Doe's Cafe">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="I'm interested in a free mockup..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-submit">Send Request</button>
+          <div id="formStatus" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="logo">DevStudio</div>
+      <p>&copy; 2026 DevStudio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
